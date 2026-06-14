@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somesh Upadhyay | Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            padding:20px 10%;
+            background:#111827;
+            position:sticky;
+            top:0;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+        }
+
+        .hero{
+            text-align:center;
+            padding:100px 20px;
+        }
+
+        .hero h1{
+            font-size:50px;
+        }
+
+        .hero span{
+            color:#38bdf8;
+        }
+
+        .btn{
+            padding:12px 20px;
+            background:#38bdf8;
+            color:black;
+            border:none;
+            border-radius:5px;
+            text-decoration:none;
+            margin:10px;
+            display:inline-block;
+        }
+
+        section{
+            padding:70px 10%;
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+        }
+
+        .skills, .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#111827;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Somesh</h2>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Somesh Upadhyay</span></h1>
+
+    <p>B.Tech CSE (Data Science) Student | Data Scientist Enthusiast</p>
+
+    <br>
+
+    <a href="#" class="btn">Download Resume</a>
+
+    <a href="https://github.com/Somesh1234321/credit-scoring-model"
+       class="btn">GitHub</a>
+
+    <a href="https://www.linkedin.com/in/somesh-upadhyay-4352a7369/"
+       class="btn">LinkedIn</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a second-year B.Tech student at
+        JSS Academy of Technical Education, Noida,
+        specializing in Computer Science and Engineering
+        with Data Science.
+
+        I am passionate about Data science,ML,
+        Deep Learning, and Generative AI.
+        I enjoy building real-world projects
+        and solving practical problems using AI.
+    </p>
+</section>
+
+<section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, C++, Python</p>
+        </div>
+
+        <div class="card">
+            <h3>Web</h3>
+            <p>HTML, CSS</p>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <p>MySQL</p>
+        </div>
+
+        <div class="card">
+            <h3>AI/ML</h3>
+            <p>Machine Learning, Deep Learning,
+            Generative AI</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Credit Scoring Model</h3>
+
+            <p>
+                Built a Machine Learning model
+                to predict customer creditworthiness
+                using Random Forest Classifier.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Handwritten Character Recognition</h3>
+
+            <p>
+                Developed a CNN model using MNIST
+                dataset for digit recognition.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Emotion Recognition from Speech</h3>
+
+            <p>
+                Deep Learning based emotion detection
+                using speech signals.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: your_email@gmail.com</p>
+
+    <p>GitHub: github.com/YOUR_USERNAME</p>
+
+    <p>LinkedIn: linkedin.com/in/YOUR_PROFILE</p>
+
+</section>
+
+<footer>
+    © 2026 Somesh Upadhyay | Portfolio Website
+</footer>
+
+</body>
+</html>
